@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Anamta ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .card {
+        text-align: center;
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        max-width: 400px;
+        animation: float 3s infinite ease-in-out;
+    }
+    @keyframes float {
+        0%,100%{transform: translateY(0);}
+        50%{transform: translateY(-10px);}
+    }
+    h1 { color: #e91e63; margin-bottom: 10px; }
+    p { font-size: 18px; margin-bottom: 20px; }
+    button {
+        padding: 12px 24px;
+        border: none;
+        border-radius: 25px;
+        background: #e91e63;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        background: #ad1457;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+<div class="card">
+    <h1>Hey Anamta ✨</h1>
+    <p>I made this little page just for you...<br>
+    And it comes with a very special question.</p>
+    <button onclick="askDate()">Click to Reveal 🌹</button>
+    <p id="answer"></p>
+</div>
+
+<script>
+function askDate() {
+    let ans = confirm("Anamta ❤️, will you go on a date with me? 💖🍷✨");
+    document.getElementById("answer").textContent = ans
+        ? "Yesss!! Can't wait for our date 😍"
+        : "It's okay 🌸 Maybe another time. You are special to me anyway.";
+}
+</script>
+</body>
+</html>
